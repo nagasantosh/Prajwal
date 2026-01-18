@@ -3,213 +3,420 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prajwal Business Services – Theme Comparison</title>
+  <title>Prajwal Business Services – Light Theme Options</title>
   <style>
-    :root {
-      --primary: #1f2937;
-      --secondary: #2563eb;
-      --bg: #ffffff;
-      --text: #111827;
-      --card: #f9fafb;
-    }
-
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      transition: all 0.3s ease;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
     }
 
     header {
-      padding: 20px 40px;
-      background: var(--primary);
-      color: white;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      padding: 40px;
+      text-align: center;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
     }
 
     header h1 {
       margin: 0;
-      font-size: 22px;
+      font-size: 28px;
     }
 
-    select {
-      padding: 8px;
-      font-size: 14px;
+    header p {
+      margin-top: 10px;
+      color: #475569;
     }
 
-    .hero {
+    .theme-section {
       padding: 60px 40px;
-      text-align: center;
-      background: linear-gradient(135deg, var(--secondary), var(--primary));
+    }
+
+    .theme {
+      max-width: 1100px;
+      margin: auto;
+      margin-bottom: 80px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    .theme-header {
+      padding: 30px 40px;
       color: white;
     }
 
-    .hero h2 {
-      font-size: 36px;
-      margin-bottom: 10px;
+    .theme-body {
+      background: white;
+      padding: 40px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 30px;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 220px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-image span {
+      max-width: 220px;
+    }
+
+    .hero h3 {
+      font-size: 32px;
+      margin: 0 0 15px 0;
     }
 
     .hero p {
-      font-size: 18px;
-      max-width: 700px;
-      margin: auto;
+      font-size: 17px;
+      color: #475569;
+      margin-bottom: 20px;
     }
 
-    .section {
-      padding: 50px 40px;
-      max-width: 1100px;
-      margin: auto;
+    .hero ul {
+      padding-left: 18px;
+      margin: 0;
+      color: #334155;
+    }
+
+    .hero ul li {
+      margin-bottom: 8px;
+    }
+
+    .hero-box {
+      background: #f8fafc;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 24px;
     }
 
     .cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 20px;
     }
 
     .card {
-      background: var(--card);
-      padding: 25px;
+      background: #f8fafc;
+      padding: 20px;
       border-radius: 12px;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      border: 1px solid #e5e7eb;
     }
 
     footer {
+      padding: 40px;
       text-align: center;
-      padding: 30px;
-      background: var(--primary);
-      color: white;
+      background: #ffffff;
+      border-top: 1px solid #e5e7eb;
+      color: #475569;
     }
 
-    /* ================= LIGHT THEMES ================= */
+    /* ================= THEME VARIANTS ================= */
 
-    /* THEME 1: Clean Corporate Light */
-    body.theme-light-corporate {
-      --primary: #1e3a8a;
-      --secondary: #3b82f6;
-      --bg: #ffffff;
-      --text: #0f172a;
-      --card: #f8fafc;
+    /* Shared accent usage */
+    .theme h3 {
+      margin-top: 0;
     }
 
-    /* THEME 2: Soft Professional Light */
-    body.theme-light-soft {
-      --primary: #334155;
-      --secondary: #0ea5e9;
-      --bg: #f9fafb;
-      --text: #111827;
-      --card: #ffffff;
+    .theme .accent {
+      font-weight: bold;
     }
 
-    /* ================= MEDIUM THEMES ================= */
-
-    /* THEME 3: Balanced Corporate Blue */
-    body.theme-medium-blue {
-      --primary: #1f2937;
-      --secondary: #2563eb;
-      --bg: #f1f5f9;
-      --text: #0f172a;
-      --card: #ffffff;
+    .theme .card {
+      border-left: 4px solid transparent;
     }
 
-    /* THEME 4: Startup Growth Green */
-    body.theme-medium-green {
-      --primary: #065f46;
-      --secondary: #10b981;
-      --bg: #ecfdf5;
-      --text: #022c22;
-      --card: #ffffff;
+    .theme .hero-box {
+      border-left: 4px solid transparent;
     }
 
-    /* ================= DARK THEMES (NO BLACK, DESK-FRIENDLY) ================= */
-
-    /* THEME 5: Warm Graphite Dark */
-    body.theme-dark-graphite {
-      --primary: #374151;      /* graphite grey */
-      --secondary: #60a5fa;    /* soft blue */
-      --bg: #4b5563;           /* medium dark grey */
-      --text: #f9fafb;         /* near-white */
-      --card: #6b7280;         /* lighter surface */
+    /* Theme 1: Corporate Blue Light */
+    .theme.corporate-blue .theme-header {
+      background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    }
+    .theme.corporate-blue h3,
+    .theme.corporate-blue .accent {
+      color: #1e40af;
+    }
+    .theme.corporate-blue .card,
+    .theme.corporate-blue .hero-box {
+      border-left-color: #3b82f6;
     }
 
-    /* THEME 6: Professional Indigo Dark */
-    body.theme-dark-indigo {
-      --primary: #3730a3;      /* indigo */
-      --secondary: #93c5fd;    /* light blue */
-      --bg: #312e81;           /* deep indigo (not black) */
-      --text: #eef2ff;         /* soft white */
-      --card: #4338ca;         /* elevated indigo */
+    /* Theme 2: Professional Teal Light */
+    .theme.professional-teal .theme-header {
+      background: linear-gradient(135deg, #0f766e, #2dd4bf);
+    }
+    .theme.professional-teal h3,
+    .theme.professional-teal .accent {
+      color: #0f766e;
+    }
+    .theme.professional-teal .card,
+    .theme.professional-teal .hero-box {
+      border-left-color: #2dd4bf;
     }
 
-    /* THEME 5: Soft Charcoal Dark */
-    body.theme-dark-soft {
-      --primary: #1f2937;      /* charcoal */
-      --secondary: #3b82f6;    /* calm blue */
-      --bg: #111827;           /* not pure black */
-      --text: #e5e7eb;         /* soft white */
-      --card: #1f2937;         /* elevated surface */
+    /* Theme 3: Growth Green Light */
+    .theme.growth-green .theme-header {
+      background: linear-gradient(135deg, #065f46, #34d399);
+    }
+    .theme.growth-green h3,
+    .theme.growth-green .accent {
+      color: #065f46;
+    }
+    .theme.growth-green .card,
+    .theme.growth-green .hero-box {
+      border-left-color: #34d399;
     }
 
-    /* THEME 6: Executive Slate Dark */
-    body.theme-dark-slate {
-      --primary: #334155;      /* slate */
-      --secondary: #38bdf8;    /* subtle cyan */
-      --bg: #0f172a;           /* deep slate */
-      --text: #f1f5f9;         /* readable light */
-      --card: #1e293b;         /* contrast card */
+    /* Theme 4: Trust Red Light */
+    .theme.trust-red .theme-header {
+      background: linear-gradient(135deg, #7f1d1d, #f87171);
+    }
+    .theme.trust-red h3,
+    .theme.trust-red .accent {
+      color: #7f1d1d;
+    }
+    .theme.trust-red .card,
+    .theme.trust-red .hero-box {
+      border-left-color: #f87171;
+    }
+
+    /* Theme 5: Premium Slate Light */
+    .theme.premium-slate .theme-header {
+      background: linear-gradient(135deg, #334155, #94a3b8);
+    }
+    .theme.premium-slate h3,
+    .theme.premium-slate .accent {
+      color: #334155;
+    }
+    .theme.premium-slate .card,
+    .theme.premium-slate .hero-box {
+      border-left-color: #94a3b8;
     }
   </style>
 </head>
-<body class="theme-light-corporate">
+<body>
 
-  <header>
-    <h1>Prajwal Business Services Pvt. Ltd.</h1>
-    <select onchange="changeTheme(this.value)">
-      <optgroup label="Light Themes">
-        <option value="theme-light-corporate">Clean Corporate Light</option>
-        <option value="theme-light-soft">Soft Professional Light</option>
-      </optgroup>
-      <optgroup label="Medium Themes">
-        <option value="theme-medium-blue">Balanced Corporate Blue</option>
-        <option value="theme-medium-green">Startup Growth Green</option>
-      </optgroup>
-      <optgroup label="Dark Themes">
-        <option value="theme-dark-graphite">Warm Graphite Dark</option>
-        <option value="theme-dark-indigo">Professional Indigo Dark</option>
-      </optgroup>
-    </select>
-  </header>
+<header>
+  <h1>Prajwal Business Services Pvt. Ltd.</h1>
+  <p>Light-theme website design options for professional Indian businesses</p>
+</header>
 
-  <section class="hero">
-    <h2>Professional Business Support for Growing Companies</h2>
-    <p>
-      We help medium-sized businesses, funded startups, and companies across India
-      with compliance, management services, and professional support.
-    </p>
-  </section>
+<section class="theme-section">
 
-  <section class="section">
-    <h3>Our Core Services</h3>
-    <div class="cards">
-      <div class="card">Company Incorporation & Compliance</div>
-      <div class="card">Accounting, Tax & GST Services</div>
-      <div class="card">HR, Payroll & Labour Compliance</div>
-      <div class="card">Business Advisory & Management Support</div>
+  <div class="theme corporate-blue">
+    <div class="theme-header">
+      <h2>Theme 1 – Corporate Blue (Most Safe)</h2>
     </div>
-  </section>
+    <div class="theme-body">
+      <div class="hero">
+        <div>
+          <h3>Professional Business Support for Growing Companies</h3>
+          <p>
+            We partner with medium-sized businesses, companies, and funded startups in India
+            to manage compliance, finance, and operations — so leadership can focus on growth.
+          </p>
+          <ul>
+            <li>End-to-end compliance & regulatory support</li>
+            <li>Practical advisory, not generic consulting</li>
+            <li>Structured, process-driven delivery</li>
+          </ul>
+        </div>
+        <div class="hero-image"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Professional business discussion"></div>
+        <div class="hero-box">
+          <strong>Who we work with</strong>
+          <ul>
+            <li>MSMEs & growing companies</li>
+            <li>Funded & bootstrapped startups</li>
+            <li>India-focused & global businesses</li>
+          </ul>
+        </div>
+      </div>
+      <p>Classic corporate look suitable for compliance, accounting, and advisory services.</p>
+      <div class="cards">
+        <div class="card">Company Incorporation & ROC</div>
+        <div class="card">GST, Tax & Accounting</div>
+        <div class="card">Payroll & Labour Compliance</div>
+        <div class="card">Business Advisory</div>
+      </div>
+    </div>
+  </div>
 
-  <footer>
-    © 2026 Prajwal Business Services Private Limited · India
-  </footer>
+  <div class="theme professional-teal">
+    <div class="theme-header">
+      <h2>Theme 2 – Professional Teal (Modern & Calm)</h2>
+    </div>
+    <div class="theme-body">
+      <div class="hero">
+        <div>
+          <h3>Professional Business Support for Growing Companies</h3>
+          <p>
+            We partner with medium-sized businesses, companies, and funded startups in India
+            to manage compliance, finance, and operations — so leadership can focus on growth.
+          </p>
+          <ul>
+            <li>End-to-end compliance & regulatory support</li>
+            <li>Practical advisory, not generic consulting</li>
+            <li>Structured, process-driven delivery</li>
+          </ul>
+        </div>
+        <div class="hero-image"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Professional business discussion"></div>
+        <div class="hero-box">
+          <strong>Who we work with</strong>
+          <ul>
+            <li>MSMEs & growing companies</li>
+            <li>Funded & bootstrapped startups</li>
+            <li>India-focused & global businesses</li>
+          </ul>
+        </div>
+      </div>
+      <p>Modern yet conservative. Ideal for HR services, consulting, and operations support.</p>
+      <div class="cards">
+        <div class="card">HR & Payroll</div>
+        <div class="card">Compliance Management</div>
+        <div class="card">Internal Audits</div>
+        <div class="card">Process Consulting</div>
+      </div>
+    </div>
+  </div>
 
-  <script>
-    function changeTheme(theme) {
-      document.body.className = theme;
-    }
-  </script>
+  <div class="theme growth-green">
+    <div class="theme-header">
+      <h2>Theme 3 – Growth Green (Startup Friendly)</h2>
+    </div>
+    <div class="theme-body">
+      <div class="hero">
+        <div>
+          <h3>Professional Business Support for Growing Companies</h3>
+          <p>
+            We partner with medium-sized businesses, companies, and funded startups in India
+            to manage compliance, finance, and operations — so leadership can focus on growth.
+          </p>
+          <ul>
+            <li>End-to-end compliance & regulatory support</li>
+            <li>Practical advisory, not generic consulting</li>
+            <li>Structured, process-driven delivery</li>
+          </ul>
+        </div>
+        <div class="hero-image"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Professional business discussion"></div>
+        <div class="hero-box">
+          <strong>Who we work with</strong>
+          <ul>
+            <li>MSMEs & growing companies</li>
+            <li>Funded & bootstrapped startups</li>
+            <li>India-focused & global businesses</li>
+          </ul>
+        </div>
+      </div>
+      <p>Fresh and positive. Works well for funded startups and growing MSMEs.</p>
+      <div class="cards">
+        <div class="card">Startup Advisory</div>
+        <div class="card">Fundraising Support</div>
+        <div class="card">Compliance Setup</div>
+        <div class="card">Scaling Operations</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="theme trust-red">
+    <div class="theme-header">
+      <h2>Theme 4 – Trust Red (Authority & Reliability)</h2>
+    </div>
+    <div class="theme-body">
+      <div class="hero">
+        <div>
+          <h3>Professional Business Support for Growing Companies</h3>
+          <p>
+            We partner with medium-sized businesses, companies, and funded startups in India
+            to manage compliance, finance, and operations — so leadership can focus on growth.
+          </p>
+          <ul>
+            <li>End-to-end compliance & regulatory support</li>
+            <li>Practical advisory, not generic consulting</li>
+            <li>Structured, process-driven delivery</li>
+          </ul>
+        </div>
+        <div class="hero-image"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Professional business discussion"></div>
+        <div class="hero-box">
+          <strong>Who we work with</strong>
+          <ul>
+            <li>MSMEs & growing companies</li>
+            <li>Funded & bootstrapped startups</li>
+            <li>India-focused & global businesses</li>
+          </ul>
+        </div>
+      </div>
+      <p>Strong and authoritative without being aggressive. Suitable for legal & compliance focus.</p>
+      <div class="cards">
+        <div class="card">Statutory Compliance</div>
+        <div class="card">Legal Coordination</div>
+        <div class="card">Risk Advisory</div>
+        <div class="card">Regulatory Support</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="theme premium-slate">
+    <div class="theme-header">
+      <h2>Theme 5 – Premium Slate (Executive & Neutral)</h2>
+    </div>
+    <div class="theme-body">
+      <div class="hero">
+        <div>
+          <h3>Professional Business Support for Growing Companies</h3>
+          <p>
+            We partner with medium-sized businesses, companies, and funded startups in India
+            to manage compliance, finance, and operations — so leadership can focus on growth.
+          </p>
+          <ul>
+            <li>End-to-end compliance & regulatory support</li>
+            <li>Practical advisory, not generic consulting</li>
+            <li>Structured, process-driven delivery</li>
+          </ul>
+        </div>
+        <div class="hero-image"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Professional business discussion"></div>
+        <div class="hero-box">
+          <strong>Who we work with</strong>
+          <ul>
+            <li>MSMEs & growing companies</li>
+            <li>Funded & bootstrapped startups</li>
+            <li>India-focused & global businesses</li>
+          </ul>
+        </div>
+      </div>
+      <p>Neutral premium tone. Best for CXO advisory, management consulting, and board-level services.</p>
+      <div class="cards">
+        <div class="card">CXO Advisory</div>
+        <div class="card">Strategy Consulting</div>
+        <div class="card">Business Reviews</div>
+        <div class="card">Governance Support</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Prajwal Business Services Private Limited · India
+</footer>
 
 </body>
 </html>
